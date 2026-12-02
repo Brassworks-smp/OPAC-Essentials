@@ -132,7 +132,7 @@ sourceSets.main.resources {
 }
 
 dependencies {
-    implementation "curse.maven:open-parties-and-claims-636608:9066682"
+    implementation "curse.maven:open-parties-and-claims-636608:9927815"
     implementation "curse.maven:xaeros-minimap-263420:8449819"
     implementation "curse.maven:xaeros-world-map-317780:8449921"
     implementation "curse.maven:create-328085:7963363"
